@@ -1,0 +1,54 @@
+Simple Questions
+
+What is a focused crawler?
+
+Why do we need a domain-specific crawler for medical research papers?
+
+Name one feature that a medical-focused crawler has that a general crawler does not.
+
+What is the main goal of a medical research crawler?
+
+Give one example of a trusted medical source a focused crawler should visit.
+
+What does a general web crawler do?
+
+How does a focused crawler decide which page is relevant?
+
+Why is filtering important in a medical-focused crawler?
+
+What is the role of seed URLs in a focused crawler?
+
+What type of pages should a medical-focused crawler avoid?
+
+Content-Based Image Retrieval (CBIR)
+6.1 CBIR Core Concept
+
+Design a CBIR system for retrieving similar fashion products based on visual appearance. Identify the features used and potential failure cases.
+
+6.2 Color-Based Retrieval
+
+Given two images with similar color histograms but different objects, show how color-based retrieval misleads the system and propose a correction.
+
+Non-Overlapping Lists & Proximal Nodes
+
+What is a model based on non-overlapping lists?
+
+What are proximal nodes in text retrieval?
+
+Search Engine User Interaction
+
+Why is user behavior important for ranking?
+
+What is click-through data?
+
+What is a query reformulation?
+
+Browsing & Crawler Applications
+
+What is browsing in a search engine?
+
+Give one example of browsing behavior.
+
+Give two applications of web crawlers.
+
+How do crawlers help search engines stay updated?

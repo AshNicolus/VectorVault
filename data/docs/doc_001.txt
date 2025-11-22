@@ -1,0 +1,7 @@
+Title: Introduction to Machine Learning
+
+Machine Learning (ML) is a field of artificial intelligence that focuses on building systems which can learn from data.
+  
+  <p>This text contains HTML tags and irregular spacing.</p>
+
+ML algorithms improve automatically through experience.

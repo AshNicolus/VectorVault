@@ -1,0 +1,16 @@
+[
+  {
+    "doc_id": "doc_001",
+    "path": "../data/docs\\doc_001.txt",
+    "lenghth": 38,
+    "hash": "49b3333b0008b5717f345418e9e6f1a76a46c6da598722ffece312c7b0fcf24f",
+    "preview": "title: introduction to machine learning machine learning (ml) is a field of artificial intelligence that focuses on building systems which can learn from data. this text contains html tags and irregular spacing. ml algorithms improve automatically through experience."
+  },
+  {
+    "doc_id": "model qp2",
+    "path": "../data/docs\\model qp2.txt",
+    "lenghth": 224,
+    "hash": "047ecda6f86d47aed1a05460032249029bd44ad38956f2c1a32762e2b9dd9aa2",
+    "preview": "simple questions what is a focused crawler? why do we need a domain-specific crawler for medical research papers? name one feature that a medical-focused crawler has that a general crawler does not. what is the main goal of a medical research crawler? give one example of a trusted medical source a focused crawler should visit. what does a general web crawler do? how does a focused crawler decide w"
+  }
+]
